@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title> Van Winkle Periodontics</title>
+<!-- Task 1 -->
+<link href="favicon.png" rel="icon" type="image/png"/>
+<!-- Task 5 -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to cards</a>
+<header>
+<div class="wrapper navbar">
+  <div class="brand" aria-label="Van Winkle Periodontics">
+    <img src="favicon.png" alt=""/>
+    <span>Van Winkle Periodontics</span>
+  </div>
+
+  <!-- Task 4 -->
+  <input id="nav-toggle" type="checkbox" aria-label="Toggle menu"/>
+  <label for="nav-toggle" class="hamburger"  aria-label="Menu"><span></span></label>
+
+  <!-- Horizontal menu-->
+  <ul class="navlinks" aria-label="Primary">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Products &amp; Solutions</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Straumann Campus</a></li>
+    <li><a href="#">Science</a></li>
+    <li><a href="#">About</a></li>
+    <li><a class="active" href="#">Digital Performance</a></li>
+  </ul>
+
+  <!-- Vertical menu  -->
+  <nav class="menu-panel" aria-label="Vertical Menu">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products &amp; Solutions</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Straumann Campus</a></li>
+      <li><a href="#">Science</a></li>
+      <li><a href="#">About</a></li>
+      <li><a class="active" href="#">Digital Performance</a></li>
+    </ul>
+    <div class="menu-panel-close">
+      <label for="nav-toggle" aria-label="Close menu">×</label>
+    </div>
+  </nav>
+</div>
+</header>
+<main class="wrapper" id="content">
+<section aria-label="Page intro" class="hero">
+<h1>Tooth Prosthetics</h1>
+
+
+</section>
+<!-- Task 6 -->
+<input checked="" id="filter-all" name="filter" type="radio"/>
+<input id="filter-zirconia" name="filter" type="radio"/>
+<input id="filter-polymer" name="filter" type="radio"/>
+<input id="filter-metal" name="filter" type="radio"/>
+<input id="filter-ceramic" name="filter" type="radio"/>
+<div aria-label="Filter materials" class="filters">
+<label for="filter-all">All</label>
+<label for="filter-zirconia">Zirconia</label>
+<label for="filter-ceramic">Ceramic</label>
+<label for="filter-polymer">Polymer</label>
+<label for="filter-metal">Metal</label>
+</div>
+<section aria-label="Material cards" class="cards">
+<article class="card ceramic" tabindex="0">
+<div class="card-inner">
+<div class="card-face card-front">
+<img alt="Straumann® n!ce®" src="img/straumann-nice.png"/>
+<h3>Straumann® n!ce®</h3>
+</div>
+<div class="card-face card-back">
+<p>Glass-ceramic CAD/CAM solution for fast, esthetic single-tooth restorations.</p>
+<div>
+<strong>For:</strong>
+<ul><li>M series</li><li>Centralized milling</li><li>X‑Stream™</li><li>Scan &amp; Shape</li><li>Connectivity</li></ul>
+</div>
+<div class="spacer"></div>
+<!-- Task 3 -->
+<a class="more" href="https://www.straumann.com/us/en/dental-professionals/digital-performance/consumables/blocks/straumann-nice.html" rel="noopener" target="_blank">More info</a>
+</div>
+</div>
+</article>
+<article class="card ceramic" tabindex="0">
+<div class="card-inner">
+<div class="card-face card-front">
+<img alt="IPS e.max® CAD" src="img/ips-emax-cad.png"/>
+<h3>IPS e.max® CAD</h3>
+</div>
+<div class="card-face card-back">
+<p>Lithium-disilicate glass-ceramic for highly esthetic all-ceramic restorations.</p>
+<div>
+<strong>For:</strong>
+<ul><li>M series</li><li>Centralized milling</li><li>CARES® X‑Stream™</li><li>Scan &amp; Shape</li><li>Connectivity</li></ul>
+</div>
+<div class="spacer"></div>
+
+<a class="more" href="https://www.straumann.com/us/en/dental-professionals/digital-performance/customized-prosthetics/cad-cam-tooth-prosthetics/ips-emax-cad.html" rel="noopener" target="_blank">More info</a>
+</div>
+</div>
+</article>
+<article class="card zirconia" tabindex="0">
+<div class="card-inner">
+<div class="card-face card-front">
+<img alt="zerion® LT" src="img/zerion-lt.png"/>
+<h3>zerion® LT</h3>
+</div>
+<div class="card-face card-back">
+<p>High-strength zirconia available in many shades for restorations up to full-arch.</p>
+<div>
+<strong>For:</strong>
+<ul><li>Centralized milling</li><li>X‑Stream™</li><li>Scan &amp; Shape</li><li>Connectivity</li></ul>
+</div>
+<div class="spacer"></div>
+
+<a class="more" href="https://www.straumann.com/us/en/dental-professionals/digital-performance/customized-prosthetics/cad-cam-tooth-prosthetics/zerion-lt.html" rel="noopener" target="_blank">More info</a>
+</div>
+</div>
+</article>
+<article class="card zirconia" tabindex="0">
+<div class="card-inner">
+<div class="card-face card-front">
+<img alt="3M™ ESPE™ Lava™ Plus" src="img/lava-plus.png"/>
+<h3>3M™ ESPE™ Lava™ Plus</h3>
+</div>
+<div class="card-face card-back">
+<p>Clinically proven high translucent zirconia for natural-looking full-contour restorations.</p>
+<div>
+<strong>For:</strong>
+<ul><li>Centralized milling</li><li>X‑Stream™</li><li>Scan &amp; Shape</li><li>Connectivity</li></ul>
+</div>
+<div class="spacer"></div>
+
+<a class="more" href="https://www.straumann.com/us/en/dental-professionals/digital-performance/customized-prosthetics/cad-cam-tooth-prosthetics/3m-espe-lava-plus.html" rel="noopener" target="_blank">More info</a>
+</div>
+</div>
+</article>
+<article class="card zirconia" tabindex="0">
+<div class="card-inner">
+<div class="card-face card-front">
+<img alt="3M™ Lava™ Esthetic" src="img/lava-esthetic.png"/>
+<h3>3M™ Lava™ Esthetic</h3>
+</div>
+<div class="card-face card-back">
+<p>First zirconia with built‑in fluorescence for high‑esthetic full‑contour cases.</p>
+<div>
+<strong>For:</strong>
+<ul><li>Centralized milling</li><li>Scan &amp; Shape</li><li>Connectivity</li></ul>
+</div>
+<div class="spacer"></div>
+
+<a class="more" href="https://www.straumann.com/us/en/dental-professionals/digital-performance/customized-prosthetics/cad-cam-tooth-prosthetics/3m-lava-esthetic.html" rel="noopener" target="_blank">More info</a>
+</div>
+</div>
+</article>
+<article class="card zirconia" tabindex="0">
+<div class="card-inner">
+<div class="card-face card-front">
+<img alt="zerion® HTML" src="img/zerion-html.png"/>
+<h3>zerion® HTML</h3>
+</div>
+<div class="card-face card-back">
+<p>Multi-layer high translucent zirconia with natural color gradient for full-contour cases.</p>
+<div>
+<strong>For:</strong>
+<ul><li>Centralized milling</li><li>X‑Stream™</li><li>Scan &amp; Shape</li><li>Connectivity</li></ul>
+</div>
+<div class="spacer"></div>
+
+<a class="more" href="https://www.straumann.com/us/en/dental-professionals/digital-performance/customized-prosthetics/cad-cam-tooth-prosthetics/zerion-html.html" rel="noopener" target="_blank">More info</a>
+</div>
+</div>
+</article>
+<article class="card metal" tabindex="0">
+<div class="card-inner">
+<div class="card-face card-front">
+<img alt="coron®" src="img/coron.png"/>
+<h3>coron®</h3>
+</div>
+<div class="card-face card-back">
+<p>Cobalt‑chromium alloy for veneerable screw‑retained or cemented restorations up to full‑arch.</p>
+<div>
+<strong>For:</strong>
+<ul><li>Centralized milling</li><li>CARES® X‑Stream™</li><li>CARES® Scan &amp; Shape</li><li>Connectivity</li></ul>
+</div>
+<div class="spacer"></div>
+
+<a class="more" href="https://www.straumann.com/us/en/dental-professionals/digital-performance/customized-prosthetics/cad-cam-tooth-prosthetics/coron.html" rel="noopener" target="_blank">More info</a>
+</div>
+</div>
+</article>
+<article class="card metal" tabindex="0">
+<div class="card-inner">
+<div class="card-face card-front">
+<img alt="ticon®" src="img/ticon.png"/>
+<h3>ticon®</h3>
+</div>
+<div class="card-face card-back">
+<p>Titanium Grade 4 metal for screw‑retained or cemented restorations up to full‑arch.</p>
+<div>
+<strong>For:</strong>
+<ul><li>Centralized milling</li><li>Scan &amp; Shape</li><li>Connectivity</li></ul>
+</div>
+<div class="spacer"></div>
+
+<a class="more" href="https://www.straumann.com/us/en/dental-professionals/digital-performance/customized-prosthetics/cad-cam-tooth-prosthetics/ticon.html" rel="noopener" target="_blank">More info</a>
+</div>
+</div>
+</article>
+<article class="card polymer" tabindex="0">
+<div class="card-inner">
+<div class="card-face card-front">
+<img alt="polycon® ae" src="img/polycon-ae.png"/>
+<h3>polycon® ae</h3>
+</div>
+<div class="card-face card-back">
+<p>PMMA-based acrylate polymer for temporary full-contour restorations up to full-arch.</p>
+<div>
+<strong>For:</strong>
+<ul><li>Centralized milling</li><li>X‑Stream™</li><li>Scan &amp; Shape</li><li>Connectivity</li></ul>
+</div>
+<div class="spacer"></div>
+<!-- Task 3: button links to additional content -->
+<a class="more" href="https://www.straumann.com/us/en/dental-professionals/digital-performance/customized-prosthetics/cad-cam-tooth-prosthetics/polycon-ae.html" rel="noopener" target="_blank">More info</a>
+</div>
+</div>
+</article>
+<article class="card polymer" tabindex="0">
+<div class="card-inner">
+<div class="card-face card-front">
+<img alt="VITA® CAD-Temp" src="img/vita-cad-temp.png"/>
+<h3>VITA® CAD-Temp</h3>
+</div>
+<div class="card-face card-back">
+<p>Esthetic polymer for long-term temporary crown and bridge restorations.</p>
+<div>
+<strong>For:</strong>
+<ul><li>M series</li><li>Centralized milling</li><li>X‑Stream™</li><li>Scan &amp; Shape</li><li>Third‑party mills</li></ul>
+</div>
+<div class="spacer"></div>
+
+<a class="more" href="https://www.straumann.com/us/en/dental-professionals/digital-performance/consumables/blocks/vita-cad-temp.html" rel="noopener" target="_blank">More info</a>
+</div>
+</div>
+</article>
+<article class="card polymer" tabindex="0">
+<div class="card-inner">
+<div class="card-face card-front">
+<img alt="JUVORA™ PEEK" src="img/juvora-peek.png"/>
+<h3>JUVORA™ PEEK</h3>
+</div>
+<div class="card-face card-back">
+<p>Strong and lightweight high performance polymer indicated for final full-arch restorations.</p>
+<div>
+<strong>For:</strong>
+<ul><li>M series</li><li>D series</li><li>Centralized milling</li><li>X‑Stream™</li><li>Scan &amp; Shape</li><li>Connectivity</li></ul>
+</div>
+<div class="spacer"></div>
+
+<a class="more" href="https://www.straumann.com/us/en/dental-professionals/digital-performance/consumables/discs/juvora-peek.html" rel="noopener" target="_blank">More info</a>
+</div>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<div class="wrapper footer-row">
+<div>
+<strong>Get Your Teeth Into Community Business</strong><br/>
+</div>
+<!-- Task 5 -->
+<div aria-label="Social media" class="footer-icons">
+<a aria-label="Facebook" href="https://www.facebook.com/StraumannGroup/" rel="noopener" target="_blank">
+<i class="fa-brands fa-facebook"></i>
+</a>
+<a aria-label="YouTube" href="https://www.youtube.com/@StraumannGroup" rel="noopener" target="_blank">
+<i class="fa-brands fa-youtube"></i>
+</a>
+<a aria-label="Instagram" href="https://www.instagram.com/straumanngroup/" rel="noopener" target="_blank">
+<i class="fa-brands fa-instagram"></i>
+</a>
+<a aria-label="LinkedIn" href="https://www.linkedin.com/company/straumann-group/" rel="noopener" target="_blank">
+<i class="fa-brands fa-linkedin"></i>
+</a>
+</div>
+</div>
+</footer>
+<style>
+    /* small accessibility helper (kept inline so it can't be missed) */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 10px;
+      background: #fff;
+      color: #111;
+      padding: .6rem .9rem;
+      border-radius: 10px;
+      font-weight: 800;
+      z-index: 999;
+      text-decoration: none;
+    }
+    .skip-link:focus { left: 10px; }
+  </style>
+</body>
+</html>
